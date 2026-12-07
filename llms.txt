@@ -1,6 +1,6 @@
 # B3 Tecnologias
 
-> Consultoria de tecnologia web com mais de 15 anos de mercado, fundada por Jonathas Rangel. Nascida no Rio Grande do Norte (Brasil) e hoje com sede no Porto (Portugal), atende clientes em qualquer país de forma remota, em português. Especialidades: SEO técnico, integração com o ecossistema Google (Analytics, Tag Manager, Search Console, Google News, AdSense, Ad Manager), preparação de sites para buscas com IA (llms.txt, robots.txt, Schema.org), performance, segurança, hospedagem sob medida, sistemas web e apps.
+> Consultoria de tecnologia web com mais de 15 anos de mercado. Nascida no Rio Grande do Norte (Brasil) e hoje com sede no Porto (Portugal), atende clientes em qualquer país de forma remota, em português. Especialidades: SEO técnico, integração com o ecossistema Google (Analytics, Tag Manager, Search Console, Google News, AdSense, Ad Manager), preparação de sites para buscas com IA (llms.txt, robots.txt, Schema.org), performance, segurança, hospedagem sob medida, sistemas web e apps.
 
 ## Contato
 
@@ -30,7 +30,7 @@
 
 ## História
 
-- Jonathas Rangel foi Gerente de TI da Tribuna do Norte (tribunadonorte.com.br), o maior portal de notícias do Rio Grande do Norte, por 12 anos
+- 12 anos na gestão de TI da Tribuna do Norte (tribunadonorte.com.br), o maior portal de notícias do Rio Grande do Norte
 - A B3 criou e mantém o portal da BAND RN (ibandrn.com.br)
 - Consultoria de SEO e monetização para opoti.com.br e novonoticias.com.br
 - Clientes em Pernambuco: Softagon (sistemas web) e Araripina em Foco (SEO)
