@@ -131,11 +131,11 @@
 })();
 
 /* Formulário de contato (site estático, sem backend): monta a mensagem com os campos
-   preenchidos e abre o WhatsApp. O número é o mesmo dos botões da página. */
+   preenchidos e abre o programa de e-mail do visitante. */
 (function () {
-	var form = document.querySelector('[data-whatsapp-form]');
+	var form = document.querySelector('[data-email-form]');
 	if (!form) return;
-	var WHATSAPP = '351910739970';
+	var EMAIL = 'b3tecnologias@gmail.com';
 
 	form.addEventListener('submit', function (e) {
 		e.preventDefault();
@@ -152,8 +152,7 @@
 		];
 		if (value('b3_company')) lines.push('Empresa/site: ' + value('b3_company'));
 		lines.push('Interesse: ' + value('b3_service'), '', value('b3_message'));
-		var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n'));
-		var win = window.open(url, '_blank', 'noopener');
-		if (!win) window.location.href = url;
+		var subject = 'Contato pelo site — ' + value('b3_service');
+		window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
 	});
 })();
