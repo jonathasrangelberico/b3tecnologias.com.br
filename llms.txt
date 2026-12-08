@@ -45,3 +45,4 @@
 - [Hospedagem](https://b3tecnologias.com.br/#hospedagem)
 - [Perguntas frequentes](https://b3tecnologias.com.br/#faq)
 - [Contato](https://b3tecnologias.com.br/#contato)
+- [Política de Privacidade](https://b3tecnologias.com.br/politica-de-privacidade/): dados coletados, cookies e direitos do titular (LGPD)
